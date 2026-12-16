@@ -1,0 +1,8 @@
+The Kuando Light
+
+Light Off - The device is not running or is not communicating with the recording device
+Steady Red Light - Device is recording
+Steady Yellow Light - Device is preparing to capture
+Steady Green Light - Device is idle.
+
+Flashing Green Light - Capture has been stopped or completed.

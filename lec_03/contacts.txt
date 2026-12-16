@@ -1,0 +1,3 @@
+jo,Jo,100
+Gogo,55
+Meow,18

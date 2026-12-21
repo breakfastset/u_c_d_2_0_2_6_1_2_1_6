@@ -1,0 +1,6 @@
+BYD,Sealion,B,9
+Toyota,Harrier,B,8
+GAC,AION,A,5
+Hyundai,Avante,A,8
+Rolls Royce,Phantom,B,1
+Mercedes,GLC,B,3

@@ -14,4 +14,8 @@ print("Last row las col: ", seatings[-1][-1])   # Singh
 print("-" * 40)
 
 for row in range(len(seatings)):
-    print(seatings[row])
+    print("|", end="")
+    for col in range(len(seatings[row])):
+        print(f"{seatings[row][col]:^12}", end="|")
+    print()  # print new line for each row
+    print("-" * 40)
